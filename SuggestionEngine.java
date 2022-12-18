@@ -126,7 +126,7 @@ public class SuggestionEngine extends Java8BaseListener {
 			double distance = Levenshtein.distance(word, methodName);
 			Candidate c = new Candidate(methodName, distance);
 			if(minHeap.contains(c)) {
-				System.out.println(c.methodName + ": " + c.distance + " is already in the heap.");
+				//System.out.println(c.methodName + ": " + c.distance + " is already in the heap.");
 				continue;
 			}
 			if(minHeap.size() < K) {
@@ -134,6 +134,8 @@ public class SuggestionEngine extends Java8BaseListener {
 				//System.out.println(c.methodName + ": " + c.distance + " is added.");
 			} else {
 				if(minHeap.last().compareTo(c) > 0) {
+					if(minHeap.last().distance == c.distance)
+						continue;
 					minHeap.pollLast();
 					//System.out.println(minHeap.last().methodName + ": " + minHeap.last().distance + " is removed.");
 					minHeap.add(c);
