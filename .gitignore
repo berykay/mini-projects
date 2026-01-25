@@ -1,0 +1,27 @@
+# Java build artifacts
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Build directories
+bin/
+out/
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
