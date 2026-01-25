@@ -1,4 +1,4 @@
-# BIL211 Homework 3 - Simple Paint App (Java Swing)
+# BIL211 Homework 2 - Simple Paint App (Java Swing)
 
 ## Project Overview
 This project is a simple paint application built with Java Swing. You can select a drawing mode from the top panel, choose a color, and draw on the canvas using freehand lines, points, rectangles, and move rectangles.
