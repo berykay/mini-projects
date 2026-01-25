@@ -11,10 +11,7 @@ This project is a simple paint application built with Java Swing. You can select
 - Color selection: black, green, blue
 
 ## Demo
-<video controls width="600">
-  <source src="demo.mp4" type="video/mp4" />
-  Your browser does not support the video tag.
-</video>
+![Demo](demo.gif)
 
 ## Run
 Requires Java 8+ (JDK).
