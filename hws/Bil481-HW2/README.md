@@ -77,3 +77,8 @@ You can inspect them during execution with:
 ```bash
 tail -f logs/debug.log
 ```
+
+## 📝 Notes
+- Only SuggestionEngine.java was modified, as required by the assignment
+- The project follows course-defined constraints
+- The focus is on code comprehension, correct abstraction usage, and algorithmic reasoning
