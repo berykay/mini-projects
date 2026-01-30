@@ -8,7 +8,6 @@ Welcome to the Machine Learning Models from Scratch repository! This repository 
 - [K-Means Clustering](#k-means-clustering)
 - [Linear Regression](#linear-regression)
 - [Projects](#projects)
-- [Getting Started](#getting-started)
 - [Usage](#usage)
 
 ## Decision Tree
@@ -48,25 +47,6 @@ We have included small projects that demonstrate the usage of these machine lear
 
     - [500 Person Gender-Height-Weight-Body Mass Index Project](Linear_Regression/report.ipynb)
 
-## Getting Started
-
-To get started with these machine learning models and projects, follow these steps:
-
-1. Clone this repository:
-
-   ```bash
-   git clone https://github.com/berykay/ML-Models-From-Scratch
-
-2.Navigate to the relevant model or project directory.
-
-3.Run the Python script associated with the model or project.
-
 ## Usage
 
 Each model and project has its own Python script that you can run to see the model in action. The scripts are well-documented, and you can easily customize them for your own datasets or use cases.
-
-##
-
-I hope you find these machine learning models and projects helpful for your understanding of the algorithms and their practical applications. If you have any questions or suggestions, please feel free to open an issue or reach out to us.
-
-Happy coding!
