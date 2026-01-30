@@ -1,61 +1,79 @@
-# A basic method suggestion engine. 
+# Method Suggestion Engine
 
-Given a Java class and a word, it returns method suggestions.
+A basic method suggestion engine implemented in Java.
 
-- Step 1: Builds a parse tree for the Java class
-- Step 2: Collects a set of names of public methods
-- Step 3: Computes Levenshtein distance between the word and each method name
-- Step 4: Returns the method names the least distant to the given word
+Given a Java source file and an input word, the program suggests the closest matching
+public method names based on string similarity.
 
+This project was implemented as part of **BIL 481 – Coding Assignment 2**.
 
-# Example run:
+---
 
+## 🧠 Implementation Focus
+
+This assignment required working with an existing and non-trivial codebase rather than
+building everything from scratch.
+
+The main challenge was to understand how the given structure worked, identify where the
+required logic should be implemented, and decide which existing components should be
+used and how.
+
+The provided codebase was large enough that a trial-and-error approach was not practical.
+A clear understanding of the execution flow and abstractions was necessary to implement
+the solution correctly.
+
+---
+
+## 🛠 Core Logic
+
+- Java source code is parsed using **ANTLR (Java 8 grammar)**
+- Only **public method declarations** are collected
+- **Levenshtein distance** is used to measure similarity
+- A **TreeSet** is used to efficiently keep the closest K suggestions
+- Logging is enabled for debugging and inspection
+
+---
+
+## ▶️ Running the Project
+
+Compile and run using:
+
+```bash
+make
 ```
+
+## Example Run
+```bash
 make run
 ```
 
-The output is:
-
+## Output:
 ```
-rm -f *.class
-javac *.java
-mkdir -p logs
-cat input/System.java | java -Djava.util.logging.config.file=logging.properties SuggestionEngine getProper 3
-
 Suggestions are found:
 getProperty: 2.0
 getProperties: 4.0
 clearProperty: 6.0
 ```
 
-The numbers above correspond to the distance of each method name to the given word. 3 suggestions are returned as requested.
-
-
-# Example run2:
-
-```
+## Example Run (Larger Input)
+```bash
 make run2
 ```
 
-The output is:
-
+## Output:
 ```
-rm -f *.class
-javac *.java
-mkdir -p logs
-cat input/String.java | java -Djava.util.logging.config.file=logging.properties SuggestionEngine toUpper 3
 Suggestions are found:
 toUpperCase: 4.0
 compare: 5.0
 isEmpty: 6.0
 ```
+The numbers represent the distance between the input word and the suggested method name.
+Only the requested number of suggestions is returned.
 
-# Details
-SuggestionEngine takes 2 arguments: The first one is the word and the second one is the number of suggestions we request.
-The logging location is set up in logging.properties file.
-
-You can examine the log lines by executing:
-
-```
+## 🧪 Logging
+Logs are written to:
+logs/debug.log
+You can inspect them during execution with:
+```bash
 tail -f logs/debug.log
 ```
