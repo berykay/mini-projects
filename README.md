@@ -1,16 +1,15 @@
 # Mini Projects
 
-Small projects, course work and experiments from my computer engineering studies, kept in one place.
+Small projects and homework from my computer engineering studies, kept in one place.
 
 ## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Vaccine Uptake](projects/Vaccine-Uptake-ML) | Predicts who gets flu vaccines, for a DrivenData competition | Python |
-| [Real Estate Prediction](projects/Real-Estate-Prediction) | Predicts house prices in the United States | Python |
-| [Extract zip](projects/extract_zip) | Unpacks every zip file in a folder | Python |
+| [Vaccine Uptake](projects/Vaccine-Uptake-ML) | Predicts who gets flu vaccines (course project and DrivenData competition) | Python |
+| [Real Estate Prediction](projects/Real-Estate-Prediction) | Predicts house prices in the United States (course project) | Python |
 
-## Course work
+## Homework
 
 | Homework | What it does | Built with |
 |---|---|---|
